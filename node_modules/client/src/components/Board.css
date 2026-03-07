@@ -1,0 +1,32 @@
+.board-shell {
+  margin: 16px 28px 28px;
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  overflow: auto;
+}
+
+.board-header {
+  display: grid;
+  grid-template-columns: 280px minmax(900px, 1fr);
+}
+
+.sidebar-title {
+  border-right: 1px solid #e7e7e7;
+  position: sticky;
+  left: 0;
+  background: #fff;
+  padding: 14px 16px;
+  font-size: 0.9rem;
+  color: #444;
+  z-index: 4;
+}
+
+.board-body {
+  display: grid;
+}
+
+@media (max-width: 780px) {
+  .board-shell {
+    margin: 12px 16px 16px;
+  }
+}

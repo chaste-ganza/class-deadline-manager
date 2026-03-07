@@ -1,0 +1,34 @@
+.timeline-head {
+  display: grid;
+  border-bottom: 1px solid #ededed;
+}
+
+.month-row,
+.day-row {
+  display: grid;
+}
+
+.month-row {
+  min-height: 34px;
+  align-items: end;
+  padding: 0 0 4px;
+}
+
+.month-label {
+  padding-left: 8px;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.day-row {
+  border-top: 1px solid #f1f1f1;
+}
+
+.day-label {
+  min-width: 36px;
+  border-left: 1px solid #f0f0f0;
+  padding: 8px 0;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #666;
+}

@@ -1,0 +1,18 @@
+.dashboard-page {
+  min-height: 100vh;
+}
+
+.status-message,
+.empty-state {
+  margin: 0;
+  padding: 16px 28px;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 780px) {
+  .status-message,
+  .empty-state {
+    padding: 16px;
+  }
+}
